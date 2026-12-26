@@ -769,8 +769,7 @@
         "ver": "0.25.0",
         "models": [
           {
-            "name": "pornmasterKrea2_v2TurboInt8.safetensors",
-            "url": "https://huggingface.co/mpasila/Krea-2-Models/resolve/main/pornmasterKrea2_v2TurboInt8.safetensors",
+            "name": "lustify-v10-krea-turbo-int8_convrot.safetensors",
             "directory": "diffusion_models"
           }
         ]
@@ -961,7 +960,7 @@
         "Node name for S&R": "LoadImage",
         "cnr_id": "comfy-core",
         "ver": "0.26.0",
-        "image": "choose-your-image.png"
+        "image": "279425998_1141582773352671_2339930963903914959_n.jpg"
       },
       "inputs": [],
       "outputs": [
@@ -984,7 +983,7 @@
         "image"
       ],
       "widgets_values_named": {
-        "image": "2026-12-26-230351__367334738896668.png",
+        "image": "279425998_1141582773352671_2339930963903914959_n.jpg",
         "upload": "image"
       },
       "color": "#222",
