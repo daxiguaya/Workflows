@@ -2,7 +2,7 @@
   "id": "ca58444b-35fd-45c9-9c4c-19acc93686c8",
   "revision": 0,
   "last_node_id": 317,
-  "last_link_id": 734,
+  "last_link_id": 735,
   "nodes": [
     {
       "id": 54,
@@ -2683,7 +2683,8 @@
             "name": "vae",
             "type": "VAE",
             "linkIds": [
-              681
+              681,
+              735
             ],
             "localized_name": "vae",
             "pos": [
@@ -3067,7 +3068,7 @@
                 "name": "vae",
                 "shape": 7,
                 "type": "VAE",
-                "link": null
+                "link": 735
               },
               {
                 "localized_name": "source_image",
@@ -3364,6 +3365,14 @@
             "target_id": 307,
             "target_slot": 4,
             "type": "FLOAT"
+          },
+          {
+            "id": 735,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 307,
+            "target_slot": 6,
+            "type": "VAE"
           }
         ],
         "extra": {}
