@@ -23,7 +23,9 @@
         {
           "name": "BOOLEAN",
           "type": "BOOLEAN",
-          "links": []
+          "links": [
+            249
+          ]
         }
       ],
       "title": "Add LoRA trigger to enhanced prompt?",
@@ -873,6 +875,42 @@
       "widgets_values": []
     },
     {
+      "id": 121,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        3520,
+        -560
+      ],
+      "size": [
+        320,
+        60
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            250
+          ]
+        }
+      ],
+      "title": "Enable Prompt Enhancer?",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0",
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
       "id": 212,
       "type": "Image Saver Simple",
       "pos": [
@@ -1034,7 +1072,7 @@
           "widget": {
             "name": "switch"
           },
-          "link": null
+          "link": 249
         },
         {
           "name": "switch_1",
@@ -1042,7 +1080,7 @@
           "widget": {
             "name": "switch_1"
           },
-          "link": null
+          "link": 250
         },
         {
           "name": "clip",
@@ -1719,14 +1757,6 @@
       "INT"
     ],
     [
-      421,
-      176,
-      0,
-      212,
-      0,
-      "IMAGE"
-    ],
-    [
       422,
       12,
       0,
@@ -1765,6 +1795,22 @@
       212,
       0,
       "IMAGE"
+    ],
+    [
+      249,
+      122,
+      0,
+      123,
+      1,
+      "BOOLEAN"
+    ],
+    [
+      250,
+      121,
+      0,
+      123,
+      2,
+      "BOOLEAN"
     ]
   ],
   "groups": [
@@ -1868,7 +1914,9 @@
             "id": "eb3abe86-4d4b-4406-9e4e-26bad4fbefe2",
             "name": "switch",
             "type": "BOOLEAN",
-            "linkIds": [],
+            "linkIds": [
+              241
+            ],
             "localized_name": "switch",
             "pos": [
               4416.251953125,
@@ -1879,7 +1927,9 @@
             "id": "5ca8ed49-cacd-4d01-9214-160bc76fd6d5",
             "name": "switch_1",
             "type": "BOOLEAN",
-            "linkIds": [],
+            "linkIds": [
+              236
+            ],
             "localized_name": "switch_1",
             "pos": [
               4416.251953125,
@@ -1943,7 +1993,8 @@
             "name": "clip_1",
             "type": "CLIP",
             "linkIds": [
-              57
+              57,
+              418
             ],
             "localized_name": "clip_1",
             "pos": [
@@ -2322,7 +2373,7 @@
                 "widget": {
                   "name": "switch"
                 },
-                "link": null
+                "link": 241
               }
             ],
             "outputs": [
@@ -2725,7 +2776,7 @@
                 "widget": {
                   "name": "switch"
                 },
-                "link": null
+                "link": 236
               }
             ],
             "outputs": [
@@ -3049,6 +3100,22 @@
             "target_id": -20,
             "target_slot": 1,
             "type": "CONDITIONING"
+          },
+          {
+            "id": 241,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 118,
+            "target_slot": 2,
+            "type": "BOOLEAN"
+          },
+          {
+            "id": 236,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 116,
+            "target_slot": 2,
+            "type": "BOOLEAN"
           }
         ],
         "extra": {}
