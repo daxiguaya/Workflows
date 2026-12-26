@@ -1,0 +1,461 @@
+{
+  "54": {
+    "inputs": {
+      "samples": [
+        "266:265",
+        0
+      ],
+      "vae": [
+        "116",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE解码",
+      "cnr_id": "comfy-core",
+      "ver": "0.25.0"
+    }
+  },
+  "72": {
+    "inputs": {
+      "image": "2026-12-26-230351__367334738896668.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载图像",
+      "cnr_id": "comfy-core",
+      "ver": "0.26.0"
+    }
+  },
+  "90": {
+    "inputs": {
+      "images": [
+        "54",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "97": {
+    "inputs": {
+      "shift": 4,
+      "sampling": "flow",
+      "model": [
+        "309:307",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingAuraFlow",
+    "_meta": {
+      "title": "采样算法（AuraFlow）",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "101": {
+    "inputs": {
+      "conditioning": [
+        "247:86",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "条件零化",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "105": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": true,
+        "lora": "krea\\krea2_identity_edit_v2_r128.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "krea\\krea2_raw_to_turbo_r256_comfy.safetensors",
+        "strength": 1
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "117",
+        0
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "1.0.2606200020"
+    }
+  },
+  "115": {
+    "inputs": {
+      "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+      "type": "krea2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "加载CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.25.0"
+    }
+  },
+  "116": {
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "加载VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.25.0"
+    }
+  },
+  "117": {
+    "inputs": {
+      "unet_name": "lustify-v10-krea-turbo-int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "UNet加载器",
+      "cnr_id": "comfy-core",
+      "ver": "0.25.0"
+    }
+  },
+  "241": {
+    "inputs": {
+      "seed": -1
+    },
+    "class_type": "Seed (rgthree)",
+    "_meta": {
+      "title": "Seed (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "1.0.2606200020"
+    }
+  },
+  "246": {
+    "inputs": {
+      "modelname": "",
+      "positive": [
+        "247:248",
+        0
+      ],
+      "negative": "",
+      "width": [
+        "266:264",
+        0
+      ],
+      "height": [
+        "266:264",
+        1
+      ],
+      "seed_value": [
+        "241",
+        0
+      ],
+      "steps": [
+        "266:261",
+        1
+      ],
+      "cfg": [
+        "266:261",
+        2
+      ],
+      "sampler_name": [
+        "266:262",
+        0
+      ],
+      "scheduler_name": "normal",
+      "denoise": 1,
+      "clip_skip": 0,
+      "additional_hashes": "",
+      "download_civitai_data": true,
+      "easy_remix": true,
+      "custom": ""
+    },
+    "class_type": "Image Saver Metadata",
+    "_meta": {
+      "title": "Image Saver Metadata",
+      "cnr_id": "comfyui-image-saver",
+      "ver": "1.23.0"
+    }
+  },
+  "272": {
+    "inputs": {
+      "filename": "%time_%basemodelname_%seed",
+      "path": "Images",
+      "extension": "png",
+      "lossless_webp": true,
+      "quality_jpeg_or_webp": 100,
+      "optimize_png": false,
+      "embed_workflow": true,
+      "save_workflow_as_json": false,
+      "counter": 0,
+      "time_format": "%Y-%m-%d-%H%M%S",
+      "label": true,
+      "show_preview": true,
+      "images": [
+        "90",
+        0
+      ],
+      "metadata": [
+        "246",
+        0
+      ]
+    },
+    "class_type": "Image Saver Simple",
+    "_meta": {
+      "title": "Image Saver Simple",
+      "cnr_id": "comfyui-image-saver",
+      "ver": "1.23.0"
+    }
+  },
+  "309:301": {
+    "inputs": {
+      "pixels": [
+        "309:304",
+        0
+      ],
+      "vae": [
+        "116",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE编码",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.50"
+    }
+  },
+  "309:302": {
+    "inputs": {
+      "image": [
+        "309:304",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "获取图像尺寸",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "309:304": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 1.4,
+      "resolution_steps": 64,
+      "image": [
+        "72",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "缩放图像（像素）",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "309:307": {
+    "inputs": {
+      "ref_boost": 2,
+      "ref_boost_a": 1,
+      "fit_mode": "fit",
+      "ref_position": "beside (right of target)",
+      "ref_position_a": "aligned (trained)",
+      "model": [
+        "105",
+        0
+      ],
+      "source_latent": [
+        "309:301",
+        0
+      ],
+      "vae": [
+        "116",
+        0
+      ],
+      "source_image": [
+        "309:304",
+        0
+      ],
+      "target_latent": [
+        "309:303",
+        0
+      ]
+    },
+    "class_type": "Krea2EditModelPatch",
+    "_meta": {
+      "title": "Krea2 Edit (source patch)",
+      "cnr_id": "comfyui-krea2edit",
+      "aux_id": "lbouaraba/comfyui-krea2edit",
+      "ver": "17af88332728c97ab5c7d26296b2cae59c935976"
+    }
+  },
+  "309:303": {
+    "inputs": {
+      "width": [
+        "309:302",
+        0
+      ],
+      "height": [
+        "309:302",
+        1
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptySD3LatentImage",
+    "_meta": {
+      "title": "空Latent图像（SD3）",
+      "cnr_id": "comfy-core",
+      "ver": "0.26.0"
+    }
+  },
+  "247:248": {
+    "inputs": {
+      "value": "Generate exactly one person: the same woman from the original reference image, shown in a natural, full-body side profile view.\n\n**Camera angle and pose:** Show her in a clear 90-degree side profile, with her body facing directly to the left of the frame. Her head, shoulders, chest, waist, hips, and legs should all be oriented in the same direction. The camera captures her from the side, not from the front or a three-quarter angle. She stands upright in a relaxed, natural posture, with both arms resting comfortably at her sides and her legs naturally aligned.\n\n**Composition:** Position her exactly in the horizontal center of the image, with her body centered at 50% of the image width. Leave approximately equal background space on both sides. Show her entire body from head to feet, without cropping. Do not place her near the right edge.\n\n**Identity and body shape:** Preserve the same woman's identity, original body proportions, natural feminine curves, skin tone, and physical appearance. Keep her original silhouette and proportions, including her original bust, waist, hips, and legs. Her abdomen should remain naturally smooth and firm, with no added belly fat, no protruding belly, no love handles, no back rolls, no sagging skin, and no exaggerated body folds. Do not make her heavier, bulkier, or wider than the original reference.\n\n**Clothing:** Preserve the original outfit exactly, including the original upper-body appearance, underwear, and black stockings. Do not add, remove, or change any clothing.\n\n**Background and photography:** Preserve the original background, environment, objects, lighting, shadows, colors, camera perspective, and photographic style. Only change the woman's viewing angle and standing orientation.\n\n**Strict requirements:** One woman only. One complete body only. True 90-degree side profile. Exactly centered composition. Full body visible from head to toe. Natural anatomy and realistic proportions. No duplicate person, no extra limbs, no distorted anatomy, no cropped feet, and no changes to the background."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "字符串（多行）",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "247:86": {
+    "inputs": {
+      "prompt": [
+        "247:248",
+        0
+      ],
+      "grounding_px": 1024,
+      "system_prompt": "",
+      "clip": [
+        "115",
+        0
+      ],
+      "image": [
+        "309:304",
+        0
+      ]
+    },
+    "class_type": "Krea2EditGroundedEncode",
+    "_meta": {
+      "title": "Edit Prompt",
+      "cnr_id": "comfyui-krea2edit",
+      "aux_id": "lbouaraba/comfyui-krea2edit",
+      "ver": "17af88332728c97ab5c7d26296b2cae59c935976"
+    }
+  },
+  "266:264": {
+    "inputs": {
+      "image": [
+        "72",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "获取图像尺寸",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "266:262": {
+    "inputs": {
+      "value": [
+        "266:261",
+        3
+      ]
+    },
+    "class_type": "Any to String (Image Saver)",
+    "_meta": {
+      "title": "Any to String (Image Saver)",
+      "cnr_id": "comfyui-image-saver",
+      "ver": "1.23.0"
+    }
+  },
+  "266:265": {
+    "inputs": {
+      "seed": [
+        "241",
+        0
+      ],
+      "steps": [
+        "266:261",
+        1
+      ],
+      "cfg": [
+        "266:261",
+        2
+      ],
+      "sampler_name": [
+        "266:261",
+        3
+      ],
+      "scheduler": "beta",
+      "denoise": [
+        "266:261",
+        5
+      ],
+      "model": [
+        "97",
+        0
+      ],
+      "positive": [
+        "247:86",
+        0
+      ],
+      "negative": [
+        "101",
+        0
+      ],
+      "latent_image": [
+        "309:303",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "K采样器",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "266:261": {
+    "inputs": {
+      "seed": [
+        "241",
+        0
+      ],
+      "steps": 8,
+      "cfg": 1,
+      "sampler": "euler",
+      "scheduler": "beta",
+      "denoise": 1
+    },
+    "class_type": "Input Parameters (Image Saver)",
+    "_meta": {
+      "title": "Input Parameters (Image Saver)",
+      "cnr_id": "comfyui-image-saver",
+      "ver": "1.23.0"
+    }
+  }
+}
