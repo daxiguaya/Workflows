@@ -2,7 +2,7 @@
   "id": "ca58444b-35fd-45c9-9c4c-19acc93686c8",
   "revision": 0,
   "last_node_id": 317,
-  "last_link_id": 735,
+  "last_link_id": 736,
   "nodes": [
     {
       "id": 54,
@@ -3089,7 +3089,7 @@
                 "name": "target_latent",
                 "shape": 7,
                 "type": "LATENT",
-                "link": null
+                "link": 736
               }
             ],
             "outputs": [
@@ -3106,14 +3106,14 @@
               2,
               1,
               "fit",
-              "aligned (trained)",
+              "beside (right of target)",
               "aligned (trained)"
             ],
             "widgets_values_named": {
               "ref_boost": 2,
               "ref_boost_a": 1,
               "fit_mode": "fit",
-              "ref_position": "aligned (trained)",
+              "ref_position": "beside (right of target)",
               "ref_position_a": "aligned (trained)"
             }
           },
@@ -3204,7 +3204,8 @@
                 "name": "LATENT",
                 "type": "LATENT",
                 "links": [
-                  683
+                  683,
+                  736
                 ]
               }
             ],
@@ -3373,6 +3374,14 @@
             "target_id": 307,
             "target_slot": 4,
             "type": "FLOAT"
+          },
+          {
+            "id": 736,
+            "origin_id": 303,
+            "origin_slot": 0,
+            "target_id": 307,
+            "target_slot": 9,
+            "type": "LATENT"
           }
         ],
         "extra": {}
