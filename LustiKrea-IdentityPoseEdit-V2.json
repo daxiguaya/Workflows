@@ -2,7 +2,7 @@
   "id": "ca58444b-35fd-45c9-9c4c-19acc93686c8",
   "revision": 0,
   "last_node_id": 317,
-  "last_link_id": 736,
+  "last_link_id": 735,
   "nodes": [
     {
       "id": 54,
@@ -1137,11 +1137,11 @@
         }
       ],
       "widgets_values": [
-        "example.png",
+        "2026-12-26-230351__367334738896668.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "example.png",
+        "image": "2026-12-26-230351__367334738896668.png",
         "upload": "image"
       },
       "color": "#222",
@@ -1336,78 +1336,6 @@
       "IMAGE"
     ],
     [
-      704,
-      309,
-      2,
-      308,
-      1,
-      "FLOAT"
-    ],
-    [
-      575,
-      246,
-      0,
-      272,
-      1,
-      "METADATA"
-    ],
-    [
-      468,
-      247,
-      1,
-      246,
-      0,
-      "STRING"
-    ],
-    [
-      567,
-      266,
-      4,
-      246,
-      1,
-      "INT"
-    ],
-    [
-      568,
-      266,
-      5,
-      246,
-      2,
-      "INT"
-    ],
-    [
-      472,
-      241,
-      0,
-      246,
-      3,
-      "INT"
-    ],
-    [
-      562,
-      266,
-      0,
-      246,
-      4,
-      "INT"
-    ],
-    [
-      563,
-      266,
-      1,
-      246,
-      5,
-      "FLOAT"
-    ],
-    [
-      566,
-      266,
-      3,
-      246,
-      6,
-      "STRING"
-    ],
-    [
       557,
       97,
       0,
@@ -1518,6 +1446,78 @@
       247,
       2,
       "IMAGE"
+    ],
+    [
+      704,
+      309,
+      2,
+      308,
+      1,
+      "FLOAT"
+    ],
+    [
+      575,
+      246,
+      0,
+      272,
+      1,
+      "METADATA"
+    ],
+    [
+      468,
+      247,
+      1,
+      246,
+      0,
+      "STRING"
+    ],
+    [
+      567,
+      266,
+      4,
+      246,
+      1,
+      "INT"
+    ],
+    [
+      568,
+      266,
+      5,
+      246,
+      2,
+      "INT"
+    ],
+    [
+      472,
+      241,
+      0,
+      246,
+      3,
+      "INT"
+    ],
+    [
+      562,
+      266,
+      0,
+      246,
+      4,
+      "INT"
+    ],
+    [
+      563,
+      266,
+      1,
+      246,
+      5,
+      "FLOAT"
+    ],
+    [
+      566,
+      266,
+      3,
+      246,
+      6,
+      "STRING"
     ]
   ],
   "groups": [
@@ -1554,7 +1554,7 @@
         "state": {
           "lastGroupId": 6,
           "lastNodeId": 317,
-          "lastLinkId": 734,
+          "lastLinkId": 735,
           "lastRerouteId": 1
         },
         "revision": 0,
@@ -1884,7 +1884,7 @@
         "state": {
           "lastGroupId": 6,
           "lastNodeId": 317,
-          "lastLinkId": 734,
+          "lastLinkId": 735,
           "lastRerouteId": 1
         },
         "revision": 0,
@@ -2653,7 +2653,7 @@
         "state": {
           "lastGroupId": 6,
           "lastNodeId": 317,
-          "lastLinkId": 734,
+          "lastLinkId": 735,
           "lastRerouteId": 1
         },
         "revision": 0,
@@ -3089,7 +3089,7 @@
                 "name": "target_latent",
                 "shape": 7,
                 "type": "LATENT",
-                "link": 736
+                "link": null
               }
             ],
             "outputs": [
@@ -3204,8 +3204,7 @@
                 "name": "LATENT",
                 "type": "LATENT",
                 "links": [
-                  683,
-                  736
+                  683
                 ]
               }
             ],
@@ -3320,6 +3319,14 @@
             "type": "VAE"
           },
           {
+            "id": 735,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 307,
+            "target_slot": 6,
+            "type": "VAE"
+          },
+          {
             "id": 680,
             "origin_id": -10,
             "origin_slot": 1,
@@ -3366,22 +3373,6 @@
             "target_id": 307,
             "target_slot": 4,
             "type": "FLOAT"
-          },
-          {
-            "id": 735,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 307,
-            "target_slot": 6,
-            "type": "VAE"
-          },
-          {
-            "id": 736,
-            "origin_id": 303,
-            "origin_slot": 0,
-            "target_id": 307,
-            "target_slot": 9,
-            "type": "LATENT"
           }
         ],
         "extra": {}
@@ -3398,8 +3389,8 @@
     "ds": {
       "scale": 0.7435241379310451,
       "offset": [
-        1118.3413208294066,
-        1764.867753688612
+        1028.2299221780634,
+        1793.7840980319534
       ]
     }
   },
