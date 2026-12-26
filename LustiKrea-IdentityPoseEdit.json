@@ -737,7 +737,7 @@
         },
         {
           "on": true,
-          "lora": "krea\\krea2_identity_edit_v1_2.safetensors",
+          "lora": "krea\\krea2_identity_edit_v1_2_r128.safetensors",
           "strength": 1,
           "strengthTwo": null
         },
