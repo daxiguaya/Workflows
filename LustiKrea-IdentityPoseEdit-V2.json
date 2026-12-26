@@ -49,155 +49,6 @@
       ]
     },
     {
-      "id": 308,
-      "type": "ImageScaleToTotalPixels",
-      "pos": [
-        -730,
-        -1030
-      ],
-      "size": [
-        290,
-        110
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 19,
-      "mode": 4,
-      "properties": {
-        "Node name for S&R": "ImageScaleToTotalPixels",
-        "cnr_id": "comfy-core",
-        "ver": "0.27.0"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 691
-        },
-        {
-          "name": "megapixels",
-          "type": "FLOAT",
-          "widget": {
-            "name": "megapixels"
-          },
-          "link": 704
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        }
-      ],
-      "widgets_values": [
-        "lanczos",
-        1.4,
-        64
-      ],
-      "widgets_values_named": {
-        "upscale_method": "lanczos",
-        "megapixels": 1.4,
-        "resolution_steps": 64
-      }
-    },
-    {
-      "id": 306,
-      "type": "VAEEncode",
-      "pos": [
-        -650,
-        -990
-      ],
-      "size": [
-        230,
-        100
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 18,
-      "mode": 4,
-      "properties": {
-        "Node name for S&R": "VAEEncode",
-        "cnr_id": "comfy-core",
-        "ver": "0.3.50",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65,
-        "ue_properties": {
-          "widget_ue_connectable": {}
-        }
-      },
-      "inputs": [
-        {
-          "name": "pixels",
-          "type": "IMAGE",
-          "link": 690
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 693
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": []
-        }
-      ]
-    },
-    {
-      "id": 300,
-      "type": "LoadImage",
-      "pos": [
-        -910,
-        -1170
-      ],
-      "size": [
-        380,
-        410
-      ],
-      "flags": {},
-      "order": 0,
-      "mode": 4,
-      "properties": {
-        "Node name for S&R": "LoadImage",
-        "cnr_id": "comfy-core",
-        "ver": "0.26.0",
-        "image": "clipspace/clipspace-painted-masked-1784460460455.png [input]"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": []
-        }
-      ],
-      "widgets_values": [
-        "279425998_1141582773352671_2339930963903914959_n.jpg",
-        "image"
-      ],
-      "widgets_values_named": {
-        "image": "279425998_1141582773352671_2339930963903914959_n.jpg",
-        "upload": "image"
-      },
-      "color": "#222",
-      "bgcolor": "#000"
-    },
-    {
       "id": 115,
       "type": "CLIPLoader",
       "pos": [
@@ -1280,14 +1131,6 @@
       "LATENT"
     ],
     [
-      693,
-      116,
-      0,
-      306,
-      1,
-      "VAE"
-    ],
-    [
       703,
       309,
       1,
@@ -1398,14 +1241,6 @@
       247,
       1,
       "IMAGE"
-    ],
-    [
-      704,
-      309,
-      2,
-      308,
-      1,
-      "FLOAT"
     ],
     [
       575,
