@@ -1039,6 +1039,14 @@
           "link": 249
         },
         {
+          "name": "switch_1",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "switch_1"
+          },
+          "link": null
+        },
+        {
           "name": "clip",
           "type": "CLIP",
           "link": 251
@@ -1877,6 +1885,17 @@
             "pos": [
               4416.251953125,
               620
+            ]
+          },
+          {
+            "id": "5ca8ed49-cacd-4d01-9214-160bc76fd6d5",
+            "name": "switch_1",
+            "type": "BOOLEAN",
+            "linkIds": [],
+            "localized_name": "switch_1",
+            "pos": [
+              4416.251953125,
+              640
             ]
           },
           {
