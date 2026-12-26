@@ -88,10 +88,7 @@
         {
           "name": "IMAGE",
           "type": "IMAGE",
-          "links": [
-            690,
-            701
-          ]
+          "links": []
         }
       ],
       "widgets_values": [
@@ -152,9 +149,7 @@
         {
           "name": "LATENT",
           "type": "LATENT",
-          "links": [
-            700
-          ]
+          "links": []
         }
       ]
     },
@@ -183,10 +178,7 @@
         {
           "name": "IMAGE",
           "type": "IMAGE",
-          "links": [
-            677,
-            691
-          ]
+          "links": []
         },
         {
           "name": "MASK",
@@ -1002,13 +994,13 @@
           "name": "source_latent_b",
           "shape": 7,
           "type": "LATENT",
-          "link": 700
+          "link": null
         },
         {
           "name": "source_image_b",
           "shape": 7,
           "type": "IMAGE",
-          "link": 701
+          "link": null
         }
       ],
       "outputs": [
@@ -1182,7 +1174,7 @@
           "name": "image_b",
           "shape": 7,
           "type": "IMAGE",
-          "link": 677
+          "link": null
         }
       ],
       "outputs": [
@@ -1286,22 +1278,6 @@
       54,
       0,
       "LATENT"
-    ],
-    [
-      690,
-      308,
-      0,
-      306,
-      0,
-      "IMAGE"
-    ],
-    [
-      691,
-      300,
-      0,
-      308,
-      0,
-      "IMAGE"
     ],
     [
       693,
@@ -1408,22 +1384,6 @@
       "MODEL"
     ],
     [
-      700,
-      306,
-      0,
-      309,
-      3,
-      "LATENT"
-    ],
-    [
-      701,
-      308,
-      0,
-      309,
-      4,
-      "IMAGE"
-    ],
-    [
       462,
       115,
       0,
@@ -1437,14 +1397,6 @@
       0,
       247,
       1,
-      "IMAGE"
-    ],
-    [
-      677,
-      300,
-      0,
-      247,
-      2,
       "IMAGE"
     ],
     [
