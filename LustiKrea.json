@@ -23,9 +23,7 @@
         {
           "name": "BOOLEAN",
           "type": "BOOLEAN",
-          "links": [
-            249
-          ]
+          "links": []
         }
       ],
       "title": "Add LoRA trigger to enhanced prompt?",
@@ -1036,7 +1034,7 @@
           "widget": {
             "name": "switch"
           },
-          "link": 249
+          "link": null
         },
         {
           "name": "switch_1",
@@ -1473,14 +1471,6 @@
       "STRING"
     ],
     [
-      249,
-      122,
-      0,
-      123,
-      1,
-      "BOOLEAN"
-    ],
-    [
       251,
       3,
       0,
@@ -1878,9 +1868,7 @@
             "id": "eb3abe86-4d4b-4406-9e4e-26bad4fbefe2",
             "name": "switch",
             "type": "BOOLEAN",
-            "linkIds": [
-              241
-            ],
+            "linkIds": [],
             "localized_name": "switch",
             "pos": [
               4416.251953125,
@@ -2334,7 +2322,7 @@
                 "widget": {
                   "name": "switch"
                 },
-                "link": 241
+                "link": null
               }
             ],
             "outputs": [
@@ -2901,14 +2889,6 @@
             "target_id": 116,
             "target_slot": 0,
             "type": "STRING"
-          },
-          {
-            "id": 241,
-            "origin_id": -10,
-            "origin_slot": 1,
-            "target_id": 118,
-            "target_slot": 2,
-            "type": "BOOLEAN"
           },
           {
             "id": 231,
